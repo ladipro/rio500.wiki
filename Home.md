@@ -1,1 +1,1 @@
-Welcome to the rio500 wiki!
+[About the Rio 500 project](https://github.com/ladipro/rio500/wiki/About-the-Rio-500-project)
