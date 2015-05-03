@@ -3,7 +3,7 @@ This repo contains Windows software for the ancient Diamond Rio 500 MP3 player. 
 ![Diamond Rio 500](http://i352.photobucket.com/albums/r341/ladipro/41KNTRWRMXL.jpg)
 
 ## Driver
-As far as I know, no 64-bit Windows driver has ever been released for this driver. Worry not, the driver is available for download here. It is based on the Generic USB Driver DDK sample, the magic is really just in the way IOCTLs are passed down to IOCTL_INTERNAL_USB_SUBMIT_URB which was figured out by reverse engineering the original x86 driver.
+As far as I know, no 64-bit Windows driver has ever been released for this device. Worry not, the driver is available for download here. It is based on the Generic USB Driver DDK sample, the magic is really just in the way IOCTLs are passed down to IOCTL_INTERNAL_USB_SUBMIT_URB which was figured out by reverse engineering the original x86 driver.
 
 The driver works on Windows 7, 8, and 10. Unfortunately, since the driver is unsigned, you will have to enable "test mode" by running
 
