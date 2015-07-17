@@ -19,3 +19,9 @@ The original piece of garbage shipped with the device is not worth any attention
 [http://duncanthrax.net/riofxp/](http://duncanthrax.net/riofxp/)
 
 This software works on all modern Windows operating systems, both 32-bit and 64-bit. One caveat though. There is a bug in how the COM object enumerates USB devices. If you can't get RioFXP to connect to the Rio, tweak CRio500::OpenDriver() to look for a device with "vid_0841" in the name. Or ping me and I'll help you.
+
+### Work in progress
+
+What if I told you... :-)
+
+![Shell extension teaser](http://i352.photobucket.com/albums/r341/ladipro/teaser.png)
