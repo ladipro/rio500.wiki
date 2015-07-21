@@ -24,4 +24,4 @@ This software works on all modern Windows operating systems, both 32-bit and 64-
 
 What if I told you... :-)
 
-![Shell extension teaser](http://i352.photobucket.com/albums/r341/ladipro/teaser.png)
+![Shell extension teaser](http://i352.photobucket.com/albums/r341/ladipro/teaser2.png)
